@@ -1,0 +1,13 @@
+clc,clear
+D=4.5;
+d=2.3;
+h=70;
+M=90000;
+E=210e09;
+Rho=7850;
+F=1000;
+Dis=5.29174E-05;
+K=F/Dis;
+f=sqrt(K/M)/(2*pi)
+Wn=sqrt(K/M)
+A=sqrt(20^2+(0/Wn)^2)
