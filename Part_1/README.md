@@ -1,1 +1,1 @@
-
+This project applies analytical and numerical methods to two single-degree-of-freedom systems, a wind turbine tower and a simple pendulum, using ABAQUS and MATLAB. It examines the natural frequency, free vibration, and forced vibration of damped and undamped systems, and is organized into two parts, with a bonus pendulum animation.
