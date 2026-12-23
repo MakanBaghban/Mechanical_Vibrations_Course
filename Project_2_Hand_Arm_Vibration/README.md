@@ -8,7 +8,7 @@ This project studies the vibration of an ungloved hand-arm system, modeled as a 
 
 The handle motion is applied as base excitation in three cases: to the palm-wrist-forearm mass M1 (through m3, k3, c3), to the fingers mass M2 (through m4, k4, c4), and to both simultaneously. Each case is solved in two ways, numerically with ODE45 and in Simulink, and the responses are then compared qualitatively.
 
-`ODE45.m` contains the three cases (`stp1`, `stp2`, `stp3`), the response plots, and an animation of the system. `Simulink_Part_1.slx`, `Simulink_Part_2.slx` and `Simulink_Part_3.slx` are the corresponding Simulink models, and `Simulink_Data.mat` holds the parameters they use.
+`MATLAB/ODE45.m` contains the three cases (`stp1`, `stp2`, `stp3`), the response plots, and an animation of the system. `Simulink/Simulink_Part_1.slx`, `Simulink/Simulink_Part_2.slx` and `Simulink/Simulink_Part_3.slx` are the corresponding Simulink models, and `Simulink/Simulink_Data.mat` holds the parameters they use.
 
 ## System parameters
 
