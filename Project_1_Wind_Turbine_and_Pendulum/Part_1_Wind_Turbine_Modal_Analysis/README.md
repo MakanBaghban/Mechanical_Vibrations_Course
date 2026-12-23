@@ -1,6 +1,6 @@
 # Part 1: Wind Turbine Modal Analysis
 
-The task is to study a wind turbine tower, a tapered column-like structure whose continuously varying cross-section complicates a purely analytical treatment. The nacelle is therefore replaced by a point mass at the tip, reducing the system to a single degree of freedom whose stiffness is obtained from a static load. The task covers modal analysis, static analysis, cross-validation of the two, the harmonic response under a 20 cm displacement, and the beating phenomenon in the undamped case, comparing ODE45 against the analytical solution.
+The task is to study a wind turbine tower, a tapered column-like structure whose continuously varying cross-section complicates a purely analytical treatment. The nacelle is therefore replaced by a point mass at the tip, reducing the system to a single degree of freedom whose stiffness is obtained from a static load. The task covers modal analysis, static analysis, cross-validation of the two, and the harmonic response under a 20 cm displacement.
 
 <p align="center">
   <img src="Images/Wind_Turbine_Structural_Data.png" width="600" alt="Wind turbine structural data">
