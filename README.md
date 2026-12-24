@@ -10,3 +10,5 @@ This repository contains the two projects of the Mechanical Vibrations course at
 | [Project 2](Project_2_Hand_Arm_Vibration) | Five-degree-of-freedom hand-arm model | Lagrange formulation, response to harmonic base excitation, comparison of ODE45 and Simulink | MATLAB, ODE45, Simulink |
 
 Each project folder has its own README describing the problem and the files it contains.
+
+This was a group project completed with a classmate.
